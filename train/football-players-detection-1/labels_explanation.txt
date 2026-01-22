@@ -1,0 +1,7 @@
+column1 = class_id
+column2 = xywh  (x_center, y_center, width, height)
+column3 = xywhn ((x_center, y_center, width, height, normalized (0-1))
+column4 = xyxy  (x_min, y_min, x_max, y_max (top-left to bottom-right))
+column5 = xyxyn (same - normalized)
+
+for more queries: check [data.yaml]
