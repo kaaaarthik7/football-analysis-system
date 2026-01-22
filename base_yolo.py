@@ -1,7 +1,7 @@
 #yolo is used for detection, segmentation (COCO), pose (COCO), OBB (DOTAv1), and classification (ImageNET)
 from ultralytics import YOLO
 
-model = YOLO('yolov8x')  
+model = YOLO('models/best.pt')  #custom trained model 
 
 results = model.predict(source="dataset/08fd33_4.mp4", save=True, project = "outputs", name = "football_analysis_1")
 print(results[0]) #prints only the result of first frame 
